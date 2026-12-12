@@ -21,8 +21,10 @@ def check(review: str) -> None:
     """Fail loudly rather than ship a line the gate would refuse."""
     if not review.strip():
         raise ValueError("review must not be blank")
-    if "\n" in review or "\r" in review:
-        raise ValueError("review must be a single line")
+    if "\n" in review or "\r" in review or "\t" in review:
+        raise ValueError("review must be a single line without tabs")
+    if review != review.strip():
+        raise ValueError("review must not have leading or trailing whitespace")
     if len(review) > MAX_CHARACTERS:
         raise ValueError(
             f"review is {len(review)} characters; limit is {MAX_CHARACTERS}"
@@ -46,6 +48,8 @@ def main() -> None:
     path = output_path()
     # No trailing newline: the file is exactly the one judged line.
     path.write_text(REVIEW, encoding="utf-8")
+    if path.read_text(encoding="utf-8") != REVIEW:
+        raise OSError(f"written entry at {path} does not match the review")
     print(f"wrote {len(REVIEW)} characters to {path}")
 
 

@@ -1,6 +1,8 @@
 # makefun-noodle-yelp-20261212
 
 [![make.fun bounty](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
+[![make.fun rank](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/efrendi111094-crypto/makefun-noodle-yelp-20261212/rank.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
+[![make.fun reward](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/efrendi111094-crypto/makefun-noodle-yelp-20261212/reward.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
 
 Entry for the make.fun bounty **"Your Instant Noodles' One-Line Yelp Review of
 Your Life Choices"**: one Yelp-style line, at most 199 characters, spoken in
